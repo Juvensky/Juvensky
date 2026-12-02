@@ -1,6 +1,6 @@
 # Hi, I'm Juvensky Berlus
 
-I'm an infrastructure and network operations engineer. I've spent the last 6 years keeping production systems running. Right now I support 4 MDFs and 46 IDFs at Capital One. Before that I was a Support Engineer III at Amazon Robotics, where I was on PagerDuty for a 24/7 robot fleet, led high-severity incidents and wrote the RCAs. I use this account for labs and side projects that let me go deeper than my day job does.
+I'm an infrastructure and network operations engineer. I've spent the last 6 years keeping production systems running: network operations, P1/P2 incident response, PagerDuty on-call for a 24/7 fleet, and RCAs. I use this account for labs and side projects that let me go deeper than my day job does.
 
 **Looking for:** SRE, network operations, and infrastructure roles. NJ/NYC or remote.
 [LinkedIn](https://linkedin.com/in/berlusjuven)
